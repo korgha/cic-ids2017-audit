@@ -222,16 +222,16 @@ fig, ax = plt.subplots(figsize=(6.2, 2.5), layout="constrained")
 names = {"U": "Cannot be determined (U)", "O": "Original (O)", "R": "Re-extracted (R)", "S": "Own correction (S)", "C": "Corrected (C)"}
 for i, v in enumerate(names):
     r = shares.set_index("indicator").loc[f"version {v}"]
-    ax.barh(i, 100 * r["share"], height=.6, color="#0072B2" if v == "C" else "#A6A6A6")
-    ax.errorbar(100 * r["share"], i, xerr=[[100 * (r["share"] - r["ci_low"])], [100 * (r["ci_high"] - r["share"])]], color="#222222", capsize=3, lw=1.1)
+    ax.barh(i, 100 * r["share"], height=.6, color="#5A5A5A" if v == "C" else "#BDBDBD")
+    ax.errorbar(100 * r["share"], i, xerr=[[100 * (r["share"] - r["ci_low"])], [100 * (r["ci_high"] - r["share"])]], color="#000000", capsize=3, lw=1.1)
     ax.text(100 * r["ci_high"] + 1.4, i, f"{int(r['k'])} of {int(r['n'])}", va="center")
 ax.set_yticks(range(5), names.values()); ax.set_xlim(0, 72); ax.set_xlabel("Share of articles, %")
 fig.savefig(OUT / "fig1_versions.png", dpi=400); plt.close(fig)
 
 fig, axes = plt.subplots(1, 2, figsize=(6.6, 2.9), layout="constrained")
-spec = [(axes[0], "corrected version, sample", "#0072B2", "o", "-", -.07, "Corrected version"),
-        (axes[0], "cites an error report, sample", "#B34700", "s", "--", .07, "Cites error reports"),
-        (axes[1], "cites an error report, all retrieved", "#B34700", "s", "--", 0, None)]
+spec = [(axes[0], "corrected version, sample", "#000000", "o", "-", -.07, "Corrected version"),
+        (axes[0], "cites an error report, sample", "#6B6B6B", "s", "--", .07, "Cites error reports"),
+        (axes[1], "cites an error report, all retrieved", "#6B6B6B", "s", "--", 0, None)]
 for ax, name, col, mk, ls, dx, lab in spec:
     d = years[years["series"] == name]
     ax.errorbar(d["year"] + dx, 100 * d["share"], yerr=[(100 * (d["share"] - d["ci_low"])).clip(0), (100 * (d["ci_high"] - d["share"])).clip(0)],

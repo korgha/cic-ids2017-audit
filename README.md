@@ -17,6 +17,15 @@ Data and code for the article "Corrections are published, so what next: do artic
 | `code/analysis.py` | Recalculates all tables and figures from `data/` |
 | `results/` | Output of `analysis.py` |
 
+## Data sources
+
+| Source | What it gives | Terms |
+|---|---|---|
+| [OpenAlex](https://openalex.org) | Articles that mention the dataset, their metadata and reference lists | CC0 |
+| Open full texts from publishers, repositories and OpenAlex | Sections on data and preprocessing, used for coding | Only legally open copies were read. They are not distributed here |
+| [Engelen et al., 2021](https://doi.org/10.1109/SPW53761.2021.00009), [Liu et al., 2022](https://doi.org/10.1109/CNS56114.2022.9947235) and the other error reports listed in `CODING_SCHEME.md` | Description of the errors and of the corrected versions | Cited |
+| numpy, pandas, SciPy, statsmodels, matplotlib | Calculations and figures | BSD-type licences, matplotlib under its own PSF-based licence |
+
 ## How to repeat the calculation
 
 ```
@@ -28,8 +37,8 @@ The collection notebook needs a free OpenAlex API key, stored in the environment
 
 ## Who coded the articles
 
-- The language model Claude (Anthropic) coded all 363 texts from passages selected by a program.
-- The language model ChatGPT (OpenAI, basic version) independently coded 50 randomly chosen articles.
+- The language model Claude Opus 5.6 (Anthropic) coded all 363 texts from passages selected by a program.
+- The language model ChatGPT (OpenAI, free version, December 2026) independently coded 50 randomly chosen articles.
 - The author decided on 23 articles: 20 on which the models disagreed and 3 more with signs of a corrected version. In `sample_coded.csv` they have `decided_by = author`.
 - In `agreement_50.csv`, `author_first_decision` is the author's first answer, given without seeing the codes of the models. `eligible_final` and `version_final` are the codes after a second look at the text; seven answers changed.
 - The author also checked by hand the 30 articles on which both models agreed. The check was made in two passes, because in the first pass the question about original experiments was misunderstood. `author_pass1_*` holds the first pass, `author_pass1_after_question` the 12 answers given after a clarifying question, and `author_pass2_*` the second pass.
