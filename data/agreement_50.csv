@@ -1,51 +1,51 @@
-no,id,title,year,eligible_claude,version_claude,acknowledges_claude,eligible_chatgpt,version_chatgpt,acknowledges_chatgpt,author_first_decision,eligible_final,version_final
-1,W7164569684,Systematic Literature Review of AI-Driven Multi-Cloud Anomaly Detection in Zero-Trust Frameworks,2026,0,,,0,,,,0,
-2,W7225468409,A deep learning-driven adaptive edge intelligence framework for real-time Internet of Things applications,2026,1,O,0,1,O,0,,1,O
-3,W4399990335,Incremental Adversarial Learning for Polymorphic Attack Detection,2024,1,O,0,1,O,0,,1,O
-4,W7127100825,Evaluating Blackhole Attack Detection Strategies for Secure Heterogeneous Wireless Sensor Networks,2025,0,,,1,U,0,1,0,
-5,W7225118250,FALB-IDS: A Privacy-Preserving Federated Learning and Blockchain Framework for Scalable IoT Intrusion Detection,2026,1,O,0,1,U,0,O,1,O
-6,W4362716385,Network Intrusion Anomaly Detection Model Based on Multiclassifier Fusion Technology,2023,1,O,0,1,O,0,,1,O
-7,W4392162631,Intrusion Detection System based on Chaotic Opposition for IoT Network,2024,0,,,1,O,0,0,0,
-8,W4416462335,An efficient federated learning based defense mechanism for software defined network cyber threats through machine learning models,2025,1,U,0,1,U,0,,1,U
-9,W7225161404,SYROSE:AI POWERED NIDS SYSTEM USING MACHINE LEARNING.,2026,1,O,0,1,U,0,R,1,O
-10,W7164808419,The F-ELV-Based Privacy-Preserving Framework for Intrusion Detection in SDN-IoT Network,2026,1,O,0,1,U,0,R,1,O
-11,W7105797354,Hybrid Model for DDoS Detection in Cloud Environment,2025,1,U,0,1,U,0,,1,U
-12,W4407943910,Ensemble Learning for Network Intrusion Detection Based on Correlation and Embedded Feature Selection Techniques,2025,1,O,0,1,O,0,,1,O
-13,W4385977839,Feature Engineering and Model Optimization Based Classification Method for Network Intrusion Detection,2023,1,O,0,1,O,0,,1,O
-14,W7164017775,Enhanced Advanced Persistent Threat Detection Utilizing Hybridizing Base-Line 2D-CNN Model with Genetic and Cat Swarm Optimizations,2026,0,,,1,U,0,0,0,
-15,W7130513538,A Systematic Review of Machine-Learning-Based Detection of DDoS Attacks in Software-Defined Networks,2026,0,,,0,,,,0,
-16,W4361011288,A DNN Architecture Generation Method for DDoS Detection via Genetic Alogrithm,2023,1,O,0,1,U,0,O,1,O
-17,W7202397832,A Dual Optimized LightGBM-XGBoost Architecture for Real Time Cloud Data Leakage Prevention,2026,1,O,0,1,U,0,R,1,O
-18,W7234311317,A Semi-supervised Few-Shot Framework for Detecting Stealth Malicious Network Traffic,2026,1,U,0,1,U,0,,1,U
-19,W4416696329,A novel IoT threat detection using GWO feature selection and CNN-enhanced LightGBM,2025,0,,,1,U,0,0,0,
-20,W4400391865,Adversarial attack defense analysis: An empirical approach in cybersecurity perspective,2024,1,U,0,1,U,0,,1,U
-21,W7155396462,GeoForensic-AI: A Lightweight and Explainable Forensic AI Framework for Modern Digital Ecosystems,2026,1,U,0,1,U,0,,1,U
-22,W4384564296,Anomaly detection in streaming data: A comparison and evaluation study,2023,1,U,0,0,,,0,1,U
-23,W7083203312,Hybrid Intrusion Detection System Based on Optimal Feature Selection and Evolutionary Algorithm for Wired Networks,2025,0,,,1,U,0,0,0,
-24,W4416549399,Deep Learning from Imperfectly Labeled Malware Data,2025,1,C,0,1,O,0,O,1,C
-25,W7224557005,Stability-Constrained Meta-Reinforcement Defence against Learning-Enabled Autonomous Malware,2026,1,O,0,1,O,0,,1,O
-26,W4391547729,Enhancing Intrusion Detection Through Federated Learning With Enhanced Ghost_BiNet and Homomorphic Encryption,2024,1,O,0,1,O,0,,1,O
-27,W7217732025,Adaptive Cyber Threat Detection Using Hybrid Deep Learning Models in Multi-Cloud Environments,2024,1,U,0,1,U,0,,1,U
-28,W7216855062,Efficient DDOS Detection in Internet of Medical Things using CNN-ACL Approach,2023,1,O,0,1,U,0,U,1,U
-29,W7223027873,Machine Learning Multi-Class Intrusion DetectionSystem Using Embedded Feature Selection and Multi-Level Hierarchy Classification,2026,0,,,1,U,0,0,0,
-30,W7210280731,Graph isomorphism network-based intrusion detection method constructed from fixed time-window flow graph,2026,1,R,0,1,U,0,R,1,R
-31,W7164340137,Data Exploration in IoT and Edge Environments: A Lightweight Deep Learning Model for Botnet Attack Detection,2026,0,,,1,U,0,0,0,
-32,W7151470152,Artificial intelligence driven multi agent framework for adaptive cyber attack simulation and automated incident response in cyber range environments,2026,1,O,0,1,O,0,,1,O
-33,W4417483936,Improving Intrusion Detection in IoT Networks with a Hybrid CNN-BiLSTM Deep Learning Model,2026,1,U,0,0,,,0,1,U
-34,W7223318858,Application and legal response of ensemble learning based on hyperparameter optimization in privacy protection,2026,1,O,0,1,O,0,,1,O
-35,W7164935222,Boosting Intrusion Detection Accuracy With a Multibranch Deep Learning Framework,2026,1,O,0,1,U,0,O,1,O
-36,W7159650189,"Toward Autonomous SOC Operations: End-to-End LLM Framework for Threat Detection, Query Generation, and Resolution in Security Operations",2026,0,,,0,,,,0,
-37,W7162756149,"FLBEC: A Unified Framework Integrating Federated Learning, Blockchain, and Edge Computing for Privacy-Preserving Cybersecurity Governance in Next-Generation Networks",2026,1,O,0,1,O,0,,1,O
-38,W4405790958,Network Intrusion Detection System Using Reptile Search with Whale Optimization Algorithm and Multi Head Attention Long Short Term-Memory in IoT,2025,1,O,0,1,O,0,,1,O
-39,W7171557144,Reducing False Positives in AI-Based Intrusion Detection Systems Using Hybrid Artificial Intelligence for Oil and Gas Critical Infrastructure,2026,1,U,0,1,U,0,,1,U
-40,W4415011921,Advancing Multi-Class Intrusion Detection: A Comparative Evaluation of LSTM and Bi-LSTM on Class-Imbalanced CIC-IDS-2017,2025,1,O,0,1,O,0,,1,O
-41,W7128549808,Combining Deep Q-Networks with Graph Neural Networks for Network Attack Prediction,2025,1,U,0,1,U,0,,1,U
-42,W7162876775,An Intelligent Hybrid Machine Learning Framework for Accurate Network Intrusion Detection in Modern Cybersecurity Systems,2026,1,U,0,1,U,0,,1,U
-43,W7254902559,Machine-Learning Intrusion Detection in IoMT: A Systematic Mapping of SDN Integration,2026,0,,,0,,,,0,
-44,W7127188266,OptiFLIDS: Optimized Federated Learning for Energy-Efficient Intrusion Detection in IoT,2025,0,,,0,,,,0,
-45,W4411540954,Optimizing anomaly detection models for edge IIoT with an enhanced firefly algorithm-based hyperparameter tuning strategy,2025,0,,,0,,,,0,
-46,W7214343007,Domain-Shift Aware Continual Intrusion Detection Using Adaptive Knowledge Transfer and Prototype Memory,2026,1,O,0,1,O,0,,1,O
-47,W4406087868,An intelligent hybrid approach combining fuzzy C-means and the sperm whale algorithm for cyber attack detection in IoT networks,2025,0,,,1,U,0,0,0,
-48,W7128948300,Development of an Intrusion Detection System in Web Applications Using C- Means and Decision Tree Algorithm,2023,1,O,0,1,O,0,,1,O
-49,W4385877082,A multimodal hybrid parallel network intrusion detection model,2023,1,R,0,1,O,0,O,1,O
-50,W7167011952,High-Recall Intrusion Prevention in SDN-IoT: A Hash-Based Lightweight Défense using NSL-KDD and CIC-IDS-2017 Datasets,2026,1,O,0,1,O,0,,1,O
+no,id,title,year,eligible_claude,version_claude,acknowledges_claude,eligible_chatgpt,version_chatgpt,acknowledges_chatgpt,author_first_decision,author_pass1_eligible,author_pass1_version,author_pass1_after_question,author_pass2_eligible,author_pass2_version,eligible_final,version_final
+1,W7164569684,Systematic Literature Review of AI-Driven Multi-Cloud Anomaly Detection in Zero-Trust Frameworks,2026,0,,,0,,,,0,U,1,0,U,0,
+2,W7225468409,A deep learning-driven adaptive edge intelligence framework for real-time Internet of Things applications,2026,1,O,0.0,1,O,0.0,,0,U,0,1,O,1,O
+3,W4399990335,Incremental Adversarial Learning for Polymorphic Attack Detection,2024,1,O,0.0,1,O,0.0,,1,U,,1,U,1,O
+4,W7127100825,Evaluating Blackhole Attack Detection Strategies for Secure Heterogeneous Wireless Sensor Networks,2025,0,,,1,U,0.0,1,,,,,,0,
+5,W7225118250,FALB-IDS: A Privacy-Preserving Federated Learning and Blockchain Framework for Scalable IoT Intrusion Detection,2026,1,O,0.0,1,U,0.0,O,,,,,,1,O
+6,W4362716385,Network Intrusion Anomaly Detection Model Based on Multiclassifier Fusion Technology,2023,1,O,0.0,1,O,0.0,,0,O,0,1,O,1,O
+7,W4392162631,Intrusion Detection System based on Chaotic Opposition for IoT Network,2024,0,,,1,O,0.0,0,,,,,,0,
+8,W4416462335,An efficient federated learning based defense mechanism for software defined network cyber threats through machine learning models,2025,1,U,0.0,1,U,0.0,,1,U,,1,U,1,U
+9,W7225161404,SYROSE:AI POWERED NIDS SYSTEM USING MACHINE LEARNING.,2026,1,O,0.0,1,U,0.0,R,,,,,,1,O
+10,W7164808419,The F-ELV-Based Privacy-Preserving Framework for Intrusion Detection in SDN-IoT Network,2026,1,O,0.0,1,U,0.0,R,,,,,,1,O
+11,W7105797354,Hybrid Model for DDoS Detection in Cloud Environment,2025,1,U,0.0,1,U,0.0,,1,U,,0,U,1,U
+12,W4407943910,Ensemble Learning for Network Intrusion Detection Based on Correlation and Embedded Feature Selection Techniques,2025,1,O,0.0,1,O,0.0,,0,O,1,0,O,1,O
+13,W4385977839,Feature Engineering and Model Optimization Based Classification Method for Network Intrusion Detection,2023,1,O,0.0,1,O,0.0,,0,O,1,1,O,1,O
+14,W7164017775,Enhanced Advanced Persistent Threat Detection Utilizing Hybridizing Base-Line 2D-CNN Model with Genetic and Cat Swarm Optimizations,2026,0,,,1,U,0.0,0,,,,,,0,
+15,W7130513538,A Systematic Review of Machine-Learning-Based Detection of DDoS Attacks in Software-Defined Networks,2026,0,,,0,,,,1,S,1,0,U,0,
+16,W4361011288,A DNN Architecture Generation Method for DDoS Detection via Genetic Alogrithm,2023,1,O,0.0,1,U,0.0,O,,,,,,1,O
+17,W7202397832,A Dual Optimized LightGBM-XGBoost Architecture for Real Time Cloud Data Leakage Prevention,2026,1,O,0.0,1,U,0.0,R,,,,,,1,O
+18,W7234311317,A Semi-supervised Few-Shot Framework for Detecting Stealth Malicious Network Traffic,2026,1,U,0.0,1,U,0.0,,0,U,0,1,U,1,U
+19,W4416696329,A novel IoT threat detection using GWO feature selection and CNN-enhanced LightGBM,2025,0,,,1,U,0.0,0,,,,,,0,
+20,W4400391865,Adversarial attack defense analysis: An empirical approach in cybersecurity perspective,2024,1,U,0.0,1,U,0.0,,1,U,,0,U,1,U
+21,W7155396462,GeoForensic-AI: A Lightweight and Explainable Forensic AI Framework for Modern Digital Ecosystems,2026,1,U,0.0,1,U,0.0,,1,U,,0,U,1,U
+22,W4384564296,Anomaly detection in streaming data: A comparison and evaluation study,2023,1,U,0.0,0,,,0,,,,,,1,U
+23,W7083203312,Hybrid Intrusion Detection System Based on Optimal Feature Selection and Evolutionary Algorithm for Wired Networks,2025,0,,,1,U,0.0,0,,,,,,0,
+24,W4416549399,Deep Learning from Imperfectly Labeled Malware Data,2025,1,C,0.0,1,O,0.0,O,,,,,,1,C
+25,W7224557005,Stability-Constrained Meta-Reinforcement Defence against Learning-Enabled Autonomous Malware,2026,1,O,0.0,1,O,0.0,,0,O,0,1,O,1,O
+26,W4391547729,Enhancing Intrusion Detection Through Federated Learning With Enhanced Ghost_BiNet and Homomorphic Encryption,2024,1,O,0.0,1,O,0.0,,1,U,,0,U,1,O
+27,W7217732025,Adaptive Cyber Threat Detection Using Hybrid Deep Learning Models in Multi-Cloud Environments,2024,1,U,0.0,1,U,0.0,,0,U,1,0,U,1,U
+28,W7216855062,Efficient DDOS Detection in Internet of Medical Things using CNN-ACL Approach,2023,1,O,0.0,1,U,0.0,U,,,,,,1,U
+29,W7223027873,Machine Learning Multi-Class Intrusion DetectionSystem Using Embedded Feature Selection and Multi-Level Hierarchy Classification,2026,0,,,1,U,0.0,0,,,,,,0,
+30,W7210280731,Graph isomorphism network-based intrusion detection method constructed from fixed time-window flow graph,2026,1,R,0.0,1,U,0.0,R,,,,,,1,R
+31,W7164340137,Data Exploration in IoT and Edge Environments: A Lightweight Deep Learning Model for Botnet Attack Detection,2026,0,,,1,U,0.0,0,,,,,,0,
+32,W7151470152,Artificial intelligence driven multi agent framework for adaptive cyber attack simulation and automated incident response in cyber range environments,2026,1,O,0.0,1,O,0.0,,1,U,,0,O,1,O
+33,W4417483936,Improving Intrusion Detection in IoT Networks with a Hybrid CNN-BiLSTM Deep Learning Model,2026,1,U,0.0,0,,,0,,,,,,1,U
+34,W7223318858,Application and legal response of ensemble learning based on hyperparameter optimization in privacy protection,2026,1,O,0.0,1,O,0.0,,0,O,0,1,O,1,O
+35,W7164935222,Boosting Intrusion Detection Accuracy With a Multibranch Deep Learning Framework,2026,1,O,0.0,1,U,0.0,O,,,,,,1,O
+36,W7159650189,"Toward Autonomous SOC Operations: End-to-End LLM Framework for Threat Detection, Query Generation, and Resolution in Security Operations",2026,0,,,0,,,,1,U,1,0,U,0,
+37,W7162756149,"FLBEC: A Unified Framework Integrating Federated Learning, Blockchain, and Edge Computing for Privacy-Preserving Cybersecurity Governance in Next-Generation Networks",2026,1,O,0.0,1,O,0.0,,0,O,1,1,O,1,O
+38,W4405790958,Network Intrusion Detection System Using Reptile Search with Whale Optimization Algorithm and Multi Head Attention Long Short Term-Memory in IoT,2025,1,O,0.0,1,O,0.0,,0,O,,1,O,1,O
+39,W7171557144,Reducing False Positives in AI-Based Intrusion Detection Systems Using Hybrid Artificial Intelligence for Oil and Gas Critical Infrastructure,2026,1,U,0.0,1,U,0.0,,1,U,,0,U,1,U
+40,W4415011921,Advancing Multi-Class Intrusion Detection: A Comparative Evaluation of LSTM and Bi-LSTM on Class-Imbalanced CIC-IDS-2017,2025,1,O,0.0,1,O,0.0,,0,U,,0,U,1,O
+41,W7128549808,Combining Deep Q-Networks with Graph Neural Networks for Network Attack Prediction,2025,1,U,0.0,1,U,0.0,,0,U,,0,U,1,U
+42,W7162876775,An Intelligent Hybrid Machine Learning Framework for Accurate Network Intrusion Detection in Modern Cybersecurity Systems,2026,1,U,0.0,1,U,0.0,,1,U,,1,U,1,U
+43,W7254902559,Machine-Learning Intrusion Detection in IoMT: A Systematic Mapping of SDN Integration,2026,0,,,0,,,,0,U,,0,U,0,
+44,W7127188266,OptiFLIDS: Optimized Federated Learning for Energy-Efficient Intrusion Detection in IoT,2025,0,,,0,,,,0,U,,0,U,0,
+45,W4411540954,Optimizing anomaly detection models for edge IIoT with an enhanced firefly algorithm-based hyperparameter tuning strategy,2025,0,,,0,,,,0,U,,1,O,0,
+46,W7214343007,Domain-Shift Aware Continual Intrusion Detection Using Adaptive Knowledge Transfer and Prototype Memory,2026,1,O,0.0,1,O,0.0,,1,U,,1,U,1,O
+47,W4406087868,An intelligent hybrid approach combining fuzzy C-means and the sperm whale algorithm for cyber attack detection in IoT networks,2025,0,,,1,U,0.0,0,,,,,,0,
+48,W7128948300,Development of an Intrusion Detection System in Web Applications Using C- Means and Decision Tree Algorithm,2023,1,O,0.0,1,O,0.0,,0,O,,0,U,1,O
+49,W4385877082,A multimodal hybrid parallel network intrusion detection model,2023,1,R,0.0,1,O,0.0,O,,,,,,1,O
+50,W7167011952,High-Recall Intrusion Prevention in SDN-IoT: A Hash-Based Lightweight Défense using NSL-KDD and CIC-IDS-2017 Datasets,2026,1,O,0.0,1,O,0.0,,0,C,,0,U,1,O

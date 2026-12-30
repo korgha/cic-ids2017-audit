@@ -1,0 +1,8 @@
+comparison,matched,n,share,kappa,ci_low,ci_high
+"first pass, eligibility",14,30,0.4666666666666667,0.04761904761904753,-0.20481927710843376,0.2919437224203576
+"second pass, eligibility",17,30,0.5666666666666667,0.1975308641975308,-0.036406102547971095,0.46666666666666656
+"second pass, version (eligible in both)",10,12,0.8333333333333334,0.6363636363636365,0.0,1.0
+"first pass, answers after a clarifying question",4,12,0.3333333333333333,,,
+"all decisions the same, 30 articles",15,30,0.5,,,
+first decision on disputed articles,11,20,0.55,,,
+all 50 articles (interval of the share),26,50,0.52,,0.38511744890044614,0.6520286471342196

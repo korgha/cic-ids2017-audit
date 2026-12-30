@@ -10,7 +10,7 @@ Data and code for the article "Corrections are published, so what next: do artic
 |---|---|
 | `data/frame.csv` | 12,348 articles from 2023–2026 that mention CIC-IDS2017, retrieved from OpenAlex on 29 December 2026 |
 | `data/sample_coded.csv` | Random sample of 500 articles: text status and final codes |
-| `data/agreement_50.csv` | 50 randomly chosen articles: codes of both language models, the author's decisions and the final codes |
+| `data/agreement_50.csv` | 50 randomly chosen articles: codes of both language models, all decisions of the author and the final codes |
 | `data/flow.json` | Counts for each selection stage |
 | `CODING_SCHEME.md` | Rules for every code |
 | `code/collect.ipynb` | Colab notebook: search, exclusions, random sample, open full texts |
@@ -32,6 +32,9 @@ The collection notebook needs a free OpenAlex API key, stored in the environment
 - The language model ChatGPT (OpenAI, basic version) independently coded 50 randomly chosen articles.
 - The author decided on 23 articles: 20 on which the models disagreed and 3 more with signs of a corrected version. In `sample_coded.csv` they have `decided_by = author`.
 - In `agreement_50.csv`, `author_first_decision` is the author's first answer, given without seeing the codes of the models. `eligible_final` and `version_final` are the codes after a second look at the text; seven answers changed.
+- The author also checked by hand the 30 articles on which both models agreed. The check was made in two passes, because in the first pass the question about original experiments was misunderstood. `author_pass1_*` holds the first pass, `author_pass1_after_question` the 12 answers given after a clarifying question, and `author_pass2_*` the second pass.
+- Agreement of the second pass with the models is low: 17 of 30 on eligibility (kappa 0.20). With the first decisions on the 20 disputed articles, the author's decisions fully matched the first model in 26 of 50 articles. All values are in `results/human_agreement.csv`.
+- The final codes were not changed after this check. The first model compared the 13 disagreements on eligibility with the text; there was no second human coder.
 - The other codes were not checked by a human.
 
 ## Notes

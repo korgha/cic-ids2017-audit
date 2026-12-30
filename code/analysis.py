@@ -164,6 +164,40 @@ for field, q in (("eligible", a50), ("version", both), ("acknowledges", both)):
                       "kappa": k, "ci_low": lo, "ci_high": hi})
 agreement = pd.DataFrame(agreement)
 
+# ---------- the author's decisions on the same 50 articles ----------
+pass2 = a50[a50["author_pass2_eligible"].notna()].copy()          # both models gave these 30 articles the same codes
+rest = a50[a50["author_first_decision"].notna()].copy()           # 20 articles on which the models disagreed
+own = pass2["author_pass2_eligible"].astype(int)
+two = pass2[(own == 1) & (pass2["eligible_claude"] == 1)]
+human = []
+for label, x, y in (("first pass, eligibility", pass2["author_pass1_eligible"].astype(int), pass2["eligible_claude"]),
+                    ("second pass, eligibility", own, pass2["eligible_claude"]),
+                    ("second pass, version (eligible in both)", two["author_pass2_version"], two["version_claude"])):
+    po, k = kappa(x, y)
+    lo, hi = kappa_ci(x, y)
+    human.append({"comparison": label, "matched": int((x.values == y.values).sum()), "n": len(x), "share": po,
+                  "kappa": k, "ci_low": lo, "ci_high": hi})
+q = pass2[pass2["author_pass1_after_question"].notna()]
+human.append({"comparison": "first pass, answers after a clarifying question",
+              "matched": int((q["author_pass1_after_question"] == q["eligible_claude"]).sum()), "n": len(q)})
+same30 = (own == pass2["eligible_claude"]) & ((own == 0) | (pass2["author_pass2_version"] == pass2["version_claude"]))
+by_version = rest["author_first_decision"].isin(list("CSROU"))
+same20 = np.where(by_version, rest["author_first_decision"] == rest["version_claude"],
+                  rest["author_first_decision"] == rest["eligible_claude"].astype(str))
+lo, hi = wilson(int(same30.sum() + same20.sum()), len(a50))
+human.append({"comparison": "all decisions the same, 30 articles", "matched": int(same30.sum()), "n": len(pass2)})
+human.append({"comparison": "first decision on disputed articles", "matched": int(same20.sum()), "n": len(rest)})
+human.append({"comparison": "all 50 articles (interval of the share)", "matched": int(same30.sum() + same20.sum()),
+              "n": len(a50), "share": (same30.sum() + same20.sum()) / len(a50), "ci_low": lo, "ci_high": hi})
+human = pd.DataFrame(human)
+human["share"] = human["matched"] / human["n"]
+
+# If the author's second pass were right, only this part of the eligible articles would remain
+kept = own[pass2["eligible_claude"] == 1].mean()
+n_c = int(elig["corrected"].sum())
+sensitivity = pd.concat([sensitivity, pd.DataFrame([share(n_c, n_c + int((N - n_c) * kept),
+                         f"eligible articles reduced as in the author's second pass (x {kept:.2f})")])], ignore_index=True)
+
 # ---------- power with the actual number of articles per year ----------
 sizes = np.array([int((elig["year"] == y).sum()) for y in YEARS])
 rng, power, s = np.random.default_rng(SEED), [], np.arange(4)
@@ -177,7 +211,7 @@ for first, last in ((.05, .10), (.05, .15), (.05, .20), (.05, .30)):
 power = pd.DataFrame(power)
 
 for name, t in (("shares", shares), ("sensitivity_H1", sensitivity), ("shares_by_year", years), ("trends", trends),
-                ("other_checks", other), ("model_agreement", agreement), ("power_actual_sample", power)):
+                ("other_checks", other), ("model_agreement", agreement), ("human_agreement", human), ("power_actual_sample", power)):
     t.to_csv(OUT / f"{name}.csv", index=False)
     print(f"\n{name}\n{t.round(4).to_string(index=False)}")
 print(f"\nOpenAlex and full text agree on citations in {matched} of {len(chk)} articles")
